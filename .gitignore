@@ -1,0 +1,62 @@
+# =========================
+# OS & Editors
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# =========================
+# Backend (Spring Boot / Maven / Java)
+# =========================
+target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.log
+hs_err_pid*
+replay_pid*
+
+# Local / sensitive Spring configs
+**/application-local.properties
+**/application-prod.properties
+**/application-local.yml
+**/application-prod.yml
+
+# =========================
+# Frontend (Next.js / Node)
+# =========================
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+build/
+.pnp
+.pnp.*
+.yarn/*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Env files (keep .env.example if you add one)
+.env
+.env*.local
+**/.env
+**/.env*.local
